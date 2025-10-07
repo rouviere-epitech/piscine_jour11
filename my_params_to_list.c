@@ -32,9 +32,5 @@ linked_list_t *my_params_to_list(int ac, char *const *av)
     for (int i = ac - 1; i >= 0; i--) {
         head = create_node(av[i], head);
     }
-    for (; head != NULL; head = head->next) {
-        my_putstr(head->data);
-    }
-    my_putchar('\n');
     return head;
 }
