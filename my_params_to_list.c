@@ -34,7 +34,6 @@ linked_list_t *my_params_to_list(int ac, char *const *av)
     }
     for (; head != NULL; head = head->next) {
         my_putstr(head->data);
-        my_putchar(' ');
     }
     my_putchar('\n');
     return 0;
